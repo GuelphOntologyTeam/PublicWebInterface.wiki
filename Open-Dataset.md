@@ -5,7 +5,7 @@ The difference of Open Dataset with Population Stats is that it is less interact
 
 # Development Progress
 * Front End has finished functionalities for publishing, listing, viewing detail, and searching
-* Missing editing published dataset
+* Missing Editing Published Dataset UI
 * Missing back end endpoint api due to the time constraints
 * Front End team has wrote some **minimum** php server side codes to testing the UI and make it functioning. The follow section will give an instruction about how to set it for testing or use the feature. However, it still needs backend team to write well tested api endpoint. 
 
