@@ -4,15 +4,15 @@ Main purpose of Open Dataset is to allow admin to publish dataset of specific to
 The difference of Open Dataset with Population Stats is that it is less interactive and just list of complicated data files on the server which allow user to download. It is inspired by Open Data - Open Government from Canadian Government website http://open.canada.ca/en/open-data
 
 # Development Progress
--Front End is fully functioning
--Missing back end endpoint api due to the time constraints
-*Front End team has wrote some **minimum** php server side codes to testing the UI and make it functioning. The follow section will give an instruction about how to set it for testing or use the feature. However, it still needs backend team to write well tested api endpoint. 
+* Front End is fully functioning
+* Missing back end endpoint api due to the time constraints
+* Front End team has wrote some **minimum** php server side codes to testing the UI and make it functioning. The follow section will give an instruction about how to set it for testing or use the feature. However, it still needs backend team to write well tested api endpoint. 
 
 # Make Open Dataset Live or Run it for Testing UI
--setup apache server (for mac development use MAMP)
--create mysql database in apache sever with the sql script in https://github.com/GuelphOntologyTeam/PublicWebInterface/blob/master/src/components/pages/dashboard/PublishDataset/open_data_sql.sql
- You can use phpMyAdmin import function to upload sql script and create database
--place publishdataset.php, retrievedataset.php, retrievedatasetlist.php to Apache server and update Ajax call base url in OpenDataset.jsx (line #29, #66, #100, #134, #172, #208) and PublishDataset.jsx (line #97)
+1. setup apache server (for mac development use MAMP)
+2. create mysql database in apache sever with the sql script in https://github.com/GuelphOntologyTeam/PublicWebInterface/blob/master/src/components/pages/dashboard/PublishDataset/open_data_sql.sql
+   You can use phpMyAdmin import function to upload sql script and create database
+3. place publishdataset.php, retrievedataset.php, retrievedatasetlist.php to Apache server and update Ajax call base url in OpenDataset.jsx (line #29, #66, #100, #134, #172, #208) and PublishDataset.jsx (line #97)
    OpenDataset.jsx Link https://github.com/GuelphOntologyTeam/PublicWebInterface/blob/master/src/components/pages/dashboard/OpenDataset/OpenDataset.jsx
    PublishDataset.jsx Link https://github.com/GuelphOntologyTeam/PublicWebInterface/blob/master/src/components/pages/dashboard/PublishDataset/PublishDataset.jsx
 
