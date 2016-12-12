@@ -6,7 +6,7 @@ User is able to pick interested topic and selected the criteria related to that 
 * Table generation
 * CSV download from the table on the page
 * Graph png download from the page
-* Suggestion Topic (User can send the suggestion on the page - This functionality needs some setup: **see the Topic Suggestion Functionality Setup section**)
+* Suggestion Topic (User can send the suggestion on the page - This functionality needs some setup: **see the Topic Suggestion Functionality Setup section** )
 
 -note: all these functions uses only one piece data from the backend Population team. Once it calls to get the json data, we use it for all graph plotting, table generation, csv download and graph download. It reduces multiple trips and server load. Front End has 3 functions to interact with backend: populateTopics(), populateOptions(selecedTopic), populateData(dataRequest) in PublicAnalysisInterface.js 
 
