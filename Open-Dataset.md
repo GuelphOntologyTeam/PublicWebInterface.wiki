@@ -9,11 +9,14 @@ The difference of Open Dataset with Population Stats is that it is less interact
 * Front End team has wrote some **minimum** php server side codes to testing the UI and make it functioning. The follow section will give an instruction about how to set it for testing or use the feature. However, it still needs backend team to write well tested api endpoint. 
 
 # Make Open Dataset Live or Run it for Testing UI
-1. setup apache server (for mac development use MAMP)
-2. create mysql database in apache sever with the sql script in https://github.com/GuelphOntologyTeam/PublicWebInterface/blob/master/src/components/pages/dashboard/PublishDataset/open_data_sql.sql
+1. Setup apache server (for mac development use MAMP)
+2. Create mysql database in apache sever with the sql script in https://github.com/GuelphOntologyTeam/PublicWebInterface/blob/master/src/components/pages/dashboard/PublishDataset/open_data_sql.sql
    You can use phpMyAdmin import function to upload sql script and create database
-3. place publishdataset.php, retrievedataset.php, retrievedatasetlist.php to Apache server and update Ajax call base url in OpenDataset.jsx (line #29, #66, #100, #134, #172, #208) and PublishDataset.jsx (line #97)
-   OpenDataset.jsx Link https://github.com/GuelphOntologyTeam/PublicWebInterface/blob/master/src/components/pages/dashboard/OpenDataset/OpenDataset.jsx
-   PublishDataset.jsx Link https://github.com/GuelphOntologyTeam/PublicWebInterface/blob/master/src/components/pages/dashboard/PublishDataset/PublishDataset.jsx
+3. Place publishdataset.php, retrievedataset.php, retrievedatasetlist.php to Apache server 
+4. Update Ajax call base url in OpenDataset.jsx (line #29, #66, #100, #134, #172, #208) and PublishDataset.jsx (line #97)
+   
+Link to OpenDataset.jsx https://github.com/GuelphOntologyTeam/PublicWebInterface/blob/master/src/components/pages/dashboard/OpenDataset/OpenDataset.jsx
+   
+Link to PublishDataset.jsx https://github.com/GuelphOntologyTeam/PublicWebInterface/blob/master/src/components/pages/dashboard/PublishDataset/PublishDataset.jsx
 
-
+# Json Format
