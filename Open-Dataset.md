@@ -15,10 +15,25 @@ The difference of Open Dataset with Population Stats is that it is less interact
    You can use phpMyAdmin import function to upload sql script and create database
 3. Place publishdataset.php, retrievedataset.php, retrievedatasetlist.php to Apache server 
 4. Update Ajax call base url in OpenDataset.jsx (line #29, #66, #100, #134, #172, #208) and PublishDataset.jsx (line #97)
-5. Try to publish new dataset and upload new data resource. The newly published dataset will have working download link to data files. Old datasets in database will have broken download link since the upload files are not transferred to your server. 
+5. Try to publish new dataset and upload new data resource. The newly published dataset will have working download link to data files. Old data in database will have broken download link since the upload files are not transferred to your server. 
    
 Link to OpenDataset.jsx https://github.com/GuelphOntologyTeam/PublicWebInterface/blob/master/src/components/pages/dashboard/OpenDataset/OpenDataset.jsx
    
 Link to PublishDataset.jsx https://github.com/GuelphOntologyTeam/PublicWebInterface/blob/master/src/components/pages/dashboard/PublishDataset/PublishDataset.jsx
 
 # Json Format
+    dataPost: {
+        title:e.target.title.value,
+        publisher:e.target.publisher.value,
+        subject:e.target.subject.value,
+        description:e.target.description.value,
+        license:e.target.license.value,
+        keywords:e.target.keywords.value,
+        resourceList:this.state.resourceList
+      }
+
+For more data format, see examples in 
+PublishDataset.jsx
+https://github.com/GuelphOntologyTeam/PublicWebInterface/blob/master/src/components/pages/dashboard/PublishDataset/PublishDataset.jsx
+OpenDataset.jsx 
+https://github.com/GuelphOntologyTeam/PublicWebInterface/blob/master/src/components/pages/dashboard/OpenDataset/OpenDataset.jsx
