@@ -72,4 +72,4 @@ For Pie Chart and Donut Chart
         }
     ]
 
-For more data format see the PublicAnalysisInterface.js https://github.com/GuelphOntologyTeam/PublicWebInterface/blob/master/src/components/pages/dashboard/PublicStats/PublicAnalysisInterface.js
+For more data format see examples in the PublicAnalysisInterface.js https://github.com/GuelphOntologyTeam/PublicWebInterface/blob/master/src/components/pages/dashboard/PublicStats/PublicAnalysisInterface.js
