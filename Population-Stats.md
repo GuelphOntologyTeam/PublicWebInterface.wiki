@@ -15,7 +15,7 @@ Backend code from Population Analysis team is needed to be moved to server side 
 
 # Topic Suggestion Functionality Setup
 * place suggestion.php to Apache server
-* Update from and to email addresses in suggestion.php (line #54, #59, #73)
+* Update From and To email addresses in suggestion.php (line #54, #59, #73)
 * Update Ajax call base url in SuggestTopicModal.jsx (line #66)
 * Configure smtp mail in apache server. For how to config it, see the link http://www.developerfiles.com/how-to-send-emails-from-localhost-mac-os-x-el-capitan/
 
