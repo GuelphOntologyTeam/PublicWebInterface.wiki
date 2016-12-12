@@ -4,7 +4,8 @@ Main purpose of Open Dataset is to allow admin to publish dataset of specific to
 The difference of Open Dataset with Population Stats is that it is less interactive and just list of complicated data files on the server which allow user to download. It is inspired by Open Data - Open Government from Canadian Government website http://open.canada.ca/en/open-data
 
 # Development Progress
-* Front End is fully functioning
+* Front End has finished functionalities for publishing, listing, viewing detail, and searching
+* Missing editing published dataset
 * Missing back end endpoint api due to the time constraints
 * Front End team has wrote some **minimum** php server side codes to testing the UI and make it functioning. The follow section will give an instruction about how to set it for testing or use the feature. However, it still needs backend team to write well tested api endpoint. 
 
