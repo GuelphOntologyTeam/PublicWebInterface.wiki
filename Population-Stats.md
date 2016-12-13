@@ -14,7 +14,7 @@ User is able to pick interested topic and selected the criteria related to that 
 Backend code from Population Analysis team is needed to be moved to server side endpoint api asap. It is bad design to write the Population Analysis engine as javascript. Javascript code will get downloaded to client side every time. And the internal code of Population Analysis engine will expose to user for potential security hack. Unless, make the Population Analysis engine server side javascript. And UI call it by url. Currently,Population Analysis team hasn't provide any url or api endpoint for Front End to connect. They choose to place their code in our end and let us call it directly. 
 
 # Topic Suggestion Functionality Setup
-* place suggestion.php to Apache server
+* place suggestion.php to Apache server and update host url in those file
 * Update From and To email addresses in suggestion.php (line #54, #59, #73)
 * Update Ajax call base url in SuggestTopicModal.jsx (line #66)
 * Configure smtp mail in apache server. For how to config it, see the link http://www.developerfiles.com/how-to-send-emails-from-localhost-mac-os-x-el-capitan/
