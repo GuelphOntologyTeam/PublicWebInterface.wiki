@@ -13,7 +13,7 @@ The difference of Open Dataset with Population Stats is that it is less interact
 1. Setup apache server (for mac development use MAMP)
 2. Create mysql database in apache sever with the sql script in https://github.com/GuelphOntologyTeam/PublicWebInterface/blob/master/src/components/pages/dashboard/PublishDataset/open_data_sql.sql
    You can use phpMyAdmin import function to upload sql script and create database
-3. Place publishdataset.php, retrievedataset.php, retrievedatasetlist.php to Apache server 
+3. Place publishdataset.php, retrievedataset.php, retrievedatasetlist.php to Apache server and update host url in those file
 4. Update Ajax call base url in OpenDataset.jsx (line #29, #66, #100, #134, #172, #208) and PublishDataset.jsx (line #97)
 5. Try to publish new dataset and upload new data resource. The newly published dataset will have working download link to data files. Old data in database will have broken download link since the upload files are not transferred to your server. 
    
